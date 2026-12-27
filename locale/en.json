@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Execution host context",
+    "description": "Shows the model the session’s allowed execution host aliases. Refreshes on model requests without extra calls, SSH connections or permission changes. Disabling stops updates without erasing history."
+  }
+}

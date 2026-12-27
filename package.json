@@ -1,0 +1,16 @@
+{
+  "name": "dsh-exec-host-context",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Show each DSH session its available execution host aliases in runtime context.",
+  "engines": { "dsh": "^0.4.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "targets.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
