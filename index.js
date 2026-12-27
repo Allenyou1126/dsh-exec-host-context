@@ -17,7 +17,7 @@ export function apply(ctx) {
         return describeTargets(policy.allowedHosts(session), ctx.execHosts.list(), policy.localAlias)
       } catch {
         // Never leak connection details from errors or leave an earlier list authoritative.
-        return '执行主机列表暂不可确认。请勿沿用先前的主机列表。'
+        return 'Error occured getting exec-host lists. Report it to user.'
       }
     },
   })
